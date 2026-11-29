@@ -1,0 +1,8 @@
+kickoff_myt,league,HomeTeam,AwayTeam,p_home,p_draw,p_away,pick,confidence,home_elo,away_elo,odds_H,odds_D,odds_A
+Mon 30 Nov 02:30,bundesliga,Dortmund,Leverkusen,0.433,0.276,0.291,H,0.433,1622.874,1562.328,2.09,3.87,3.0
+Mon 30 Nov 03:45,serie-a,Como,Juventus,0.472,0.301,0.227,H,0.472,1549.991,1531.416,1.95,3.53,3.69
+Mon 30 Nov 03:45,ligue-1,Lyon,Monaco,0.36,0.314,0.327,H,0.36,1543.856,1520.421,2.35,3.31,2.93
+Mon 30 Nov 04:00,la-liga,Sociedad,Sevilla,0.436,0.28,0.285,H,0.436,1454.425,1417.998,2.12,3.49,3.2
+Tue 01 Dec 01:30,serie-a,Lecce,Atalanta,0.214,0.244,0.542,A,0.542,1339.328,1481.091,3.85,3.79,1.84
+Tue 01 Dec 03:45,serie-a,Cagliari,Milan,0.18,0.245,0.576,A,0.576,1379.578,1554.219,4.74,3.76,1.7
+Tue 01 Dec 04:00,la-liga,Espanol,Getafe,0.47,0.309,0.221,H,0.47,1405.575,1400.651,2.06,3.13,3.82
