@@ -1,0 +1,27 @@
+kickoff_myt,league,HomeTeam,AwayTeam,p_home,p_draw,p_away,pick,confidence,home_elo,away_elo,odds_H,odds_D,odds_A
+Sun 06 Dec 03:45,serie-a,Napoli,Lecce,0.724,0.172,0.105,H,0.724,1536.633,1333.561,1.33,5.28,8.08
+Sun 06 Dec 03:45,ligue-1,Lens,Le Havre,0.749,0.152,0.099,H,0.749,1542.991,1335.659,1.31,5.43,8.13
+Sun 06 Dec 03:45,ligue-1,Monaco,Angers,0.788,0.132,0.08,H,0.788,1534.322,1346.544,1.25,5.95,9.97
+Sun 06 Dec 03:45,ligue-1,Paris FC,Le Mans,0.699,0.176,0.125,H,0.699,1482.898,1375.208,1.44,4.61,6.31
+Sun 06 Dec 03:45,ligue-1,Strasbourg,Lorient,0.485,0.263,0.252,H,0.485,1480.245,1439.532,2.03,3.36,3.58
+Sun 06 Dec 04:00,premier-league,Brentford,Man City,0.26,0.225,0.516,A,0.516,1491.104,1593.058,3.28,3.87,2.0
+Sun 06 Dec 04:00,la-liga,Barcelona,Celta,0.822,0.115,0.063,H,0.822,1715.276,1432.547,1.15,8.47,13.31
+Sun 06 Dec 19:30,serie-a,Genoa,Torino,0.382,0.321,0.297,H,0.382,1400.804,1392.031,2.23,3.11,3.41
+Sun 06 Dec 21:00,la-liga,Osasuna,Elche,0.48,0.292,0.227,H,0.48,1398.557,1384.514,2.01,3.41,3.63
+Sun 06 Dec 22:00,premier-league,Everton,Fulham,0.399,0.284,0.318,H,0.399,1425.409,1418.886,2.31,3.31,3.02
+Sun 06 Dec 22:00,premier-league,Newcastle,Sunderland,0.56,0.248,0.191,H,0.56,1452.428,1345.874,1.76,3.74,4.35
+Sun 06 Dec 22:00,serie-a,Lazio,Atalanta,0.466,0.258,0.276,H,0.466,1548.806,1486.858,1.97,3.83,3.37
+Sun 06 Dec 22:00,ligue-1,Troyes,Lyon,0.246,0.235,0.519,A,0.519,1349.045,1529.955,3.67,3.55,1.94
+Sun 06 Dec 22:30,bundesliga,Schalke 04,Dortmund,0.188,0.227,0.586,A,0.586,1345.358,1612.872,4.8,4.19,1.61
+Sun 06 Dec 23:15,la-liga,Ath Bilbao,Real Madrid,0.154,0.191,0.655,A,0.655,1454.737,1655.397,5.03,4.51,1.54
+Mon 07 Dec 00:15,ligue-1,Rennes,Brest,0.493,0.266,0.242,H,0.493,1501.695,1481.809,2.0,3.61,3.41
+Mon 07 Dec 00:30,premier-league,Tottenham,Arsenal,0.267,0.247,0.486,A,0.486,1417.072,1619.616,3.83,3.46,1.94
+Mon 07 Dec 00:30,bundesliga,Elversberg,Stuttgart,0.253,0.237,0.51,A,0.51,1373.226,1534.177,3.5,4.2,1.84
+Mon 07 Dec 01:00,serie-a,Juventus,Udinese,0.671,0.201,0.128,H,0.671,1521.21,1376.241,1.42,4.49,7.11
+Mon 07 Dec 01:30,la-liga,Getafe,Valencia,0.39,0.337,0.273,H,0.39,1402.037,1423.506,2.44,2.9,3.16
+Mon 07 Dec 03:45,serie-a,Milan,Parma,0.786,0.138,0.076,H,0.786,1559.33,1347.529,1.21,6.55,12.38
+Mon 07 Dec 03:45,ligue-1,Marseille,Nice,0.466,0.273,0.261,H,0.466,1539.477,1468.669,1.96,3.78,3.39
+Mon 07 Dec 04:00,la-liga,Ath Madrid,Betis,0.627,0.222,0.151,H,0.627,1588.089,1519.359,1.6,4.31,4.77
+Tue 08 Dec 01:30,serie-a,Venezia,Sassuolo,0.438,0.284,0.277,H,0.438,1281.594,1351.243,2.17,3.44,3.16
+Tue 08 Dec 03:45,serie-a,Fiorentina,Cagliari,0.6,0.234,0.166,H,0.6,1397.303,1374.466,1.65,3.96,4.85
+Tue 08 Dec 04:00,la-liga,Sevilla,Malaga,0.693,0.2,0.106,H,0.693,1432.293,1321.495,1.42,4.51,6.98
