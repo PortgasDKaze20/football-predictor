@@ -1,11 +1,4 @@
 kickoff_myt,league,HomeTeam,AwayTeam,p_home,p_draw,p_away,pick,confidence,home_elo,away_elo,odds_H,odds_D,odds_A
-Sun 06 Dec 03:45,serie-a,Napoli,Lecce,0.724,0.172,0.105,H,0.724,1536.633,1333.561,1.33,5.28,8.08
-Sun 06 Dec 03:45,ligue-1,Lens,Le Havre,0.749,0.152,0.099,H,0.749,1542.991,1335.659,1.31,5.43,8.13
-Sun 06 Dec 03:45,ligue-1,Monaco,Angers,0.788,0.132,0.08,H,0.788,1534.322,1346.544,1.25,5.95,9.97
-Sun 06 Dec 03:45,ligue-1,Paris FC,Le Mans,0.699,0.176,0.125,H,0.699,1482.898,1375.208,1.44,4.61,6.31
-Sun 06 Dec 03:45,ligue-1,Strasbourg,Lorient,0.485,0.263,0.252,H,0.485,1480.245,1439.532,2.03,3.36,3.58
-Sun 06 Dec 04:00,premier-league,Brentford,Man City,0.26,0.225,0.516,A,0.516,1491.104,1593.058,3.28,3.87,2.0
-Sun 06 Dec 04:00,la-liga,Barcelona,Celta,0.822,0.115,0.063,H,0.822,1715.276,1432.547,1.15,8.47,13.31
 Sun 06 Dec 19:30,serie-a,Genoa,Torino,0.382,0.321,0.297,H,0.382,1400.804,1392.031,2.23,3.11,3.41
 Sun 06 Dec 21:00,la-liga,Osasuna,Elche,0.48,0.292,0.227,H,0.48,1398.557,1384.514,2.01,3.41,3.63
 Sun 06 Dec 22:00,premier-league,Everton,Fulham,0.399,0.284,0.318,H,0.399,1425.409,1418.886,2.31,3.31,3.02
