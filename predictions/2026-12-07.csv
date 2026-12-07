@@ -1,7 +1,4 @@
 kickoff_myt,league,HomeTeam,AwayTeam,p_home,p_draw,p_away,pick,confidence,home_elo,away_elo,odds_H,odds_D,odds_A
-Mon 07 Dec 03:45,serie-a,Milan,Parma,0.786,0.138,0.076,H,0.786,1559.33,1347.529,1.21,6.55,12.38
-Mon 07 Dec 03:45,ligue-1,Marseille,Nice,0.466,0.273,0.261,H,0.466,1539.477,1468.669,1.96,3.78,3.39
-Mon 07 Dec 04:00,la-liga,Ath Madrid,Betis,0.627,0.222,0.151,H,0.627,1588.089,1519.359,1.6,4.31,4.77
 Tue 08 Dec 01:30,serie-a,Venezia,Sassuolo,0.438,0.284,0.277,H,0.438,1281.594,1351.243,2.17,3.44,3.16
 Tue 08 Dec 03:45,serie-a,Fiorentina,Cagliari,0.6,0.234,0.166,H,0.6,1397.303,1374.466,1.65,3.96,4.85
 Tue 08 Dec 04:00,la-liga,Sevilla,Malaga,0.693,0.2,0.106,H,0.693,1432.293,1321.495,1.42,4.51,6.98
