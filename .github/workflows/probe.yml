@@ -1,0 +1,15 @@
+name: Probe UCL sources (temporary)
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          probe() { code=$(curl -sS -m 30 -L -o out.txt -w '%{http_code}' "$1"); echo "=== $code $1 ($(wc -c < out.txt) bytes)"; head -c ${2:-400} out.txt; echo; }
+          probe "http://api.clubelo.com/Fixtures" 600
+          probe "http://api.clubelo.com/2026-12-07" 300
+          probe "https://fixturedownload.com/feed/json/champions-league-2026" 600
+          probe "https://fixturedownload.com/feed/json/champions-league-2025" 300
+          probe "https://api.github.com/repos/openfootball/football.json/contents/2026-27" 1500
+          probe "https://api.github.com/repos/openfootball/champions-league/contents" 800
+          probe "https://www.football-data.co.uk/fixtures.csv" 200
