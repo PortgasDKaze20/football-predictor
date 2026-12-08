@@ -1,0 +1,17 @@
+kickoff_myt,league,HomeTeam,AwayTeam,p_home,p_draw,p_away,pick,confidence,home_elo,away_elo
+Wed 09 Dec 04:00,champions-league,Bayern Munich,Slavia Praha,0.879,0.092,0.028,H,0.879,1717.241,1376.686
+Wed 09 Dec 04:00,champions-league,Barcelona,Man City,0.668,0.178,0.154,H,0.668,1745.719,1628.143
+Wed 09 Dec 04:00,champions-league,Roma,Sporting CP,0.593,0.195,0.212,H,0.593,1599.06,1531.087
+Wed 09 Dec 04:00,champions-league,Aston Villa,Paris SG,0.179,0.177,0.644,A,0.644,1533.249,1727.859
+Wed 09 Dec 04:00,champions-league,Man United,RB Leipzig,0.39,0.212,0.398,A,0.398,1480.58,1531.859
+Wed 09 Dec 04:00,champions-league,Napoli,Club Brugge,0.521,0.206,0.273,H,0.521,1506.889,1482.373
+Wed 09 Dec 04:00,champions-league,AEK Athens,Galatasaray,0.347,0.21,0.443,A,0.443,1385.561,1462.03
+Thu 10 Dec 01:45,champions-league,Betis,Como,0.461,0.211,0.328,H,0.461,1568.773,1578.842
+Thu 10 Dec 01:45,champions-league,S. Bratislava,Shakhtar,0.322,0.207,0.47,A,0.47,1339.934,1431.63
+Thu 10 Dec 04:00,champions-league,Liverpool,Porto,0.538,0.204,0.258,H,0.538,1594.394,1559.84
+Thu 10 Dec 04:00,champions-league,Arsenal,Real Madrid,0.489,0.209,0.302,H,0.489,1701.362,1695.615
+Thu 10 Dec 04:00,champions-league,Dortmund,Inter,0.421,0.212,0.367,H,0.421,1617.889,1651.368
+Thu 10 Dec 04:00,champions-league,PSV,Ath Madrid,0.275,0.201,0.524,A,0.524,1476.672,1598.978
+Thu 10 Dec 04:00,champions-league,Stuttgart,Lille,0.475,0.21,0.315,H,0.475,1508.146,1510.138
+Thu 10 Dec 04:00,champions-league,LASK,Fenerbahçe,0.459,0.211,0.33,H,0.459,1427.134,1438.598
+Thu 10 Dec 04:00,champions-league,Lens,Bodø/Glimt,0.475,0.21,0.315,H,0.475,1473.439,1475.463
