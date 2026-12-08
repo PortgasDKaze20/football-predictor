@@ -1,8 +1,9 @@
-"""Download all data straight from football-data.co.uk (used by GitHub Actions).
+"""Download all data from football-data.co.uk and fixturedownload.com (used by GitHub Actions).
 
 Writes:
   data/raw/odds_top5.csv             all seasons 2015-16 .. current, results + stats + odds
   data/raw/fp_refresh_YYYYMMDD.csv   upcoming top-5 fixtures with pre-match odds (kind=fixture)
+  data/raw/ucl_YYYY.json             Champions League schedule + results per season
 Same formats as the browser refresh, so predict.py works unchanged.
 """
 import csv
@@ -57,6 +58,17 @@ def main():
                 for r in rows:
                     w.writerow([league, s] + [r.get(k, "") or "" for k in KEEP])
                 print(div, s, len(rows))
+
+    # Champions League (fixturedownload.com; file "2026" = season 2026-27). Schedule + results.
+    for y in range(2017, last + 1):
+        try:
+            req = urllib.request.Request(f"https://fixturedownload.com/feed/json/champions-league-{y}",
+                                         headers={"User-Agent": "Mozilla/5.0"})
+            data = urllib.request.urlopen(req, timeout=60).read()
+            (RAW / f"ucl_{y}.json").write_bytes(data)
+            print("UCL", y, len(data), "bytes")
+        except Exception as e:  # noqa: BLE001
+            print("FAIL UCL", y, e)
 
     cur = seasons[-1]
     fixtures = [r for r in get_rows(f"{BASE}/fixtures.csv") if r.get("Div") in DIVS]

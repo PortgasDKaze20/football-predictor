@@ -7,18 +7,23 @@ import pandas as pd
 ROOT = Path(__file__).parent
 PRED = ROOT / "predictions"
 LEAGUE_NAMES = {"premier-league": "Premier League", "la-liga": "La Liga", "bundesliga": "Bundesliga",
-                "serie-a": "Serie A", "ligue-1": "Ligue 1"}
+                "serie-a": "Serie A", "ligue-1": "Ligue 1", "champions-league": "Champions League"}
 
 
 def track_record():
     res = pd.read_csv(ROOT / "data" / "raw" / "odds_top5.csv", low_memory=False).dropna(subset=["FTR"])
     res = res[["HomeTeam", "AwayTeam", "FTR", "FTHG", "FTAG", "season"]]
     res = res[res.season == res.season.max()]
+    ucl_p = ROOT / "data" / "processed" / "ucl_results.csv"
+    ucl = pd.read_csv(ucl_p) if ucl_p.exists() else res.iloc[0:0]
+    ucl = ucl[ucl.season == ucl.season.max()] if len(ucl) else ucl
     rows = []
-    files = [(f, False) for f in sorted(PRED.glob("20*.csv"))] + [(f, True) for f in sorted((PRED / "test").glob("*.csv"))]
+    files = ([(f, False) for f in sorted(PRED.glob("20*.csv"))] + [(f, False) for f in sorted(PRED.glob("ucl-*.csv"))]
+             + [(f, True) for f in sorted((PRED / "test").glob("*.csv"))])
     seen = set()
     for f, is_test in files:
-        p = pd.read_csv(f).merge(res, on=["HomeTeam", "AwayTeam"], how="inner")
+        src = ucl if f.name.startswith("ucl-") else res
+        p = pd.read_csv(f).merge(src[["HomeTeam", "AwayTeam", "FTR", "FTHG", "FTAG"]], on=["HomeTeam", "AwayTeam"], how="inner")
         for r in p.itertuples():
             key = (r.HomeTeam, r.AwayTeam)
             if key in seen:  # a match can appear in several daily files; keep the first prediction
@@ -124,7 +129,14 @@ TEMPLATE = r"""<!DOCTYPE html>
       <tr><td>60%+</td><td>70%</td><td>32%</td></tr>
       <tr><td>All matches</td><td>54%</td><td>100%</td></tr>
     </table>
-    <div class="meta" style="margin-top:8px">Tested on 3,483 matches from 2024-25 and 2025-26 that the model never saw. Model: Elo ratings + last-5 form + bookmaker odds, top 5 European leagues.</div>
+    <div class="meta" style="margin-top:8px">Top 5 leagues: tested on 3,483 matches from 2024-25 and 2025-26 that the model never saw. Model: Elo ratings + last-5 form + bookmaker odds.</div>
+    <table style="margin-top:14px">
+      <tr><th>Champions League</th><th>Correct</th><th>Share of games</th></tr>
+      <tr><td>70%+</td><td>75%</td><td>22%</td></tr>
+      <tr><td>60%+</td><td>69%</td><td>43%</td></tr>
+      <tr><td>All matches</td><td>60%</td><td>100%</td></tr>
+    </table>
+    <div class="meta" style="margin-top:8px">Champions League: tested on 279 matches (2025-26 + 2026-27 so far). Model: one Elo rating across all of Europe built from league and UCL results; no bookmaker odds, so fewer games reach ⭐ 80%.</div>
   </div>
 
   <footer>Statistical predictions, not betting advice. The model is about as accurate as bookmakers, not better. Checks for new fixtures every 3 hours.</footer>

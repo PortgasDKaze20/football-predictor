@@ -40,6 +40,7 @@ jobs:
       - name: Predict + build page
         run: |
           python -W ignore predict.py
+          python -W ignore ucl.py
           python -W ignore build_page.py
 
       - name: Save prediction history to the repo
