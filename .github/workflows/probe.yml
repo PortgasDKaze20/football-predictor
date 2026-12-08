@@ -1,16 +1,21 @@
 name: Probe UCL sources (temporary)
 on: workflow_dispatch
+permissions:
+  contents: write
 jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - shell: bash {0}
         run: |
-          probe() { code=$(curl -sS -m 20 -L -A "Mozilla/5.0" -o out.txt -w '%{http_code}' "$1"); echo "=== $code $1 ($(wc -c < out.txt) bytes)"; head -c ${2:-400} out.txt; echo; }
-          probe "http://api.clubelo.com/Fixtures" 600
-          probe "http://api.clubelo.com/2026-12-07" 300
-          probe "https://fixturedownload.com/feed/json/champions-league-2026" 600
-          probe "https://fixturedownload.com/feed/json/champions-league-2025" 300
-          probe "https://api.github.com/repos/openfootball/football.json/contents/2026-27" 1500
-          probe "https://api.github.com/repos/openfootball/champions-league/contents" 800
-          probe "https://www.football-data.co.uk/fixtures.csv" 200
+          mkdir -p ucl
+          for y in $(seq 2016 2026); do
+            code=$(curl -sS -m 30 -A "Mozilla/5.0" -o ucl/cl-$y.json -w '%{http_code}' "https://fixturedownload.com/feed/json/champions-league-$y")
+            echo "$y $code $(wc -c < ucl/cl-$y.json)"
+            [ "$code" = 200 ] || rm -f ucl/cl-$y.json
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b probe-data
+          git add ucl && git commit -qm "probe data" && git push -f origin probe-data
