@@ -1,10 +1,4 @@
 kickoff_myt,league,HomeTeam,AwayTeam,p_home,p_draw,p_away,pick,confidence,home_elo,away_elo,odds_H,odds_D,odds_A
-Sun 13 Dec 03:45,serie-a,Como,Bologna,0.616,0.237,0.147,H,0.616,1543.423,1481.315,1.59,3.95,5.54
-Sun 13 Dec 03:45,ligue-1,Angers,Strasbourg,0.209,0.265,0.527,A,0.527,1343.639,1465.822,3.74,3.69,1.89
-Sun 13 Dec 03:45,ligue-1,Brest,Troyes,0.521,0.259,0.22,H,0.521,1476.004,1344.054,1.75,3.74,4.37
-Sun 13 Dec 03:45,ligue-1,Le Havre,Le Mans,0.31,0.29,0.401,A,0.401,1348.008,1378.571,2.75,3.35,2.46
-Sun 13 Dec 03:45,ligue-1,Nice,Lens,0.393,0.269,0.339,H,0.393,1463.867,1530.641,2.31,3.59,2.81
-Sun 13 Dec 04:00,la-liga,Betis,Santander,0.707,0.181,0.112,H,0.707,1529.244,1381.707,1.42,5.15,5.94
 Sun 13 Dec 19:30,serie-a,Lazio,Roma,0.224,0.294,0.482,A,0.482,1546.277,1600.658,3.44,3.58,2.02
 Sun 13 Dec 21:00,la-liga,Ath Madrid,Valencia,0.768,0.151,0.081,H,0.768,1577.939,1438.104,1.31,5.23,8.92
 Sun 13 Dec 22:00,premier-league,Arsenal,Bournemouth,0.623,0.23,0.147,H,0.623,1616.7,1486.63,1.58,4.03,5.42
