@@ -1,0 +1,25 @@
+kickoff_myt,league,HomeTeam,AwayTeam,p_home,p_draw,p_away,pick,confidence,home_elo,away_elo,odds_H,odds_D,odds_A
+Sun 20 Dec 01:30,premier-league,Liverpool,Tottenham,0.516,0.257,0.227,H,0.516,1527.001,1409.56,1.84,3.79,3.9
+Sun 20 Dec 01:30,la-liga,Osasuna,Villarreal,0.305,0.291,0.403,A,0.403,1403.323,1532.174,3.09,3.52,2.18
+Sun 20 Dec 01:30,bundesliga,RB Leipzig,Dortmund,0.527,0.241,0.232,H,0.527,1532.777,1621.596,1.97,4.1,3.13
+Sun 20 Dec 03:45,serie-a,Roma,Juventus,0.494,0.278,0.227,H,0.494,1593.279,1515.597,1.92,3.53,3.83
+Sun 20 Dec 04:00,la-liga,Barcelona,Sociedad,0.843,0.097,0.059,H,0.843,1722.322,1433.124,1.12,9.94,14.41
+Sun 20 Dec 19:30,serie-a,Fiorentina,Bologna,0.435,0.299,0.267,H,0.435,1398.399,1476.348,2.23,3.3,3.21
+Sun 20 Dec 21:00,la-liga,Vallecano,Malaga,0.649,0.205,0.146,H,0.649,1423.361,1309.783,1.57,4.2,5.24
+Sun 20 Dec 22:00,premier-league,Brighton,Ipswich,0.768,0.146,0.086,H,0.768,1501.564,1301.472,1.3,5.53,8.72
+Sun 20 Dec 22:00,premier-league,Nott'm Forest,Everton,0.452,0.288,0.261,H,0.452,1422.457,1419.225,2.14,3.3,3.41
+Sun 20 Dec 22:00,premier-league,Sunderland,Crystal Palace,0.42,0.289,0.291,H,0.42,1356.844,1367.252,2.29,3.29,3.09
+Sun 20 Dec 22:00,serie-a,Torino,Cagliari,0.474,0.29,0.236,H,0.474,1398.891,1363.044,1.98,3.23,3.97
+Sun 20 Dec 22:00,serie-a,Venezia,Monza,0.415,0.298,0.286,H,0.415,1292.107,1342.452,2.25,3.36,3.08
+Sun 20 Dec 22:30,bundesliga,Freiburg,Stuttgart,0.526,0.256,0.218,H,0.526,1520.751,1520.87,1.9,3.81,3.58
+Sun 20 Dec 23:15,la-liga,Celta,Ath Madrid,0.238,0.258,0.504,A,0.504,1429.584,1574.045,3.96,3.5,1.88
+Mon 21 Dec 00:30,premier-league,Arsenal,Man United,0.718,0.165,0.117,H,0.718,1623.285,1428.844,1.36,5.28,7.09
+Mon 21 Dec 00:30,bundesliga,Union Berlin,Hoffenheim,0.21,0.232,0.558,A,0.558,1368.969,1473.357,3.79,4.2,1.77
+Mon 21 Dec 01:00,serie-a,Genoa,Udinese,0.393,0.322,0.285,H,0.393,1391.554,1361.205,2.27,3.07,3.36
+Mon 21 Dec 01:30,la-liga,Alaves,Elche,0.533,0.267,0.2,H,0.533,1431.686,1375.255,1.78,3.64,4.4
+Mon 21 Dec 01:30,la-liga,Getafe,Levante,0.389,0.335,0.277,H,0.389,1379.515,1374.689,2.38,3.13,3.05
+Mon 21 Dec 02:30,bundesliga,Schalke 04,M'gladbach,0.438,0.283,0.278,H,0.438,1356.914,1383.248,2.12,3.71,3.06
+Mon 21 Dec 03:45,serie-a,Atalanta,Napoli,0.321,0.276,0.403,A,0.403,1497.172,1523.854,2.47,3.8,2.52
+Mon 21 Dec 04:00,la-liga,La Coruna,Real Madrid,0.082,0.132,0.786,A,0.786,1387.612,1657.211,10.27,6.57,1.22
+Tue 22 Dec 04:00,premier-league,Chelsea,Aston Villa,0.478,0.283,0.239,H,0.478,1463.278,1489.443,1.97,3.78,3.4
+Tue 22 Dec 04:00,la-liga,Ath Bilbao,Betis,0.543,0.256,0.201,H,0.543,1471.418,1525.231,1.91,3.72,3.65
